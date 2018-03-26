@@ -1,2 +1,3 @@
-Welcome to the Design-Market wiki!
+Links to wireframe.cc:
+
 https://wireframe.cc/zTOBUd
